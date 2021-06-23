@@ -19,9 +19,7 @@
 - setup JVM's to trust webserver internal IP address (a script is included that runs against the cell)
   https://www.ibm.com/support/pages/potential-websphere-application-server-problems-when-deployed-behind-websphere-aware-proxy-server
   - Note: Subsequent JVMs being added should re-run this
- 
-
-## wishlist items
-
 - If the IHS system has multiple interfaces, the IHS admin server should listen only on the internal one
    -  this is just the `Listen` directive in conf/admin.conf. The syntax defaults to just listeing a port but can be IP:PORT
+
+
